@@ -1,0 +1,6 @@
+Welcome to the CSCI-4470-OpenSource wiki!
+
+
+* Two areas of interest are CMake and the Visualization Took (VTK). These two platforms are of interest due to the proximity of the company creating the platforms. It will be interesting to learn more about what local software companies are working on within the open source community. CMake is an extensible, open-source system that manages the build process in an operating system and in a compiler-independent manner. Unlike many cross-platform systems, CMake is designed to be used in conjunction with the native build environment.
+
+* Some alternatives to CMake are SCons, GNU Make, GNU Automake, sbt. Comparing CMake and GNU Make in particular we find that GNU Make has a significantly larger market share and is more popular, therefore CMake will likely have a smaller community and offer more room for extensibility. The technologies primarily include the CMake platform. The end goal will be a thorough understanding of the CMake platform and the uses within the open source community, such as the VTK. Potentially correcting issues documented. 
